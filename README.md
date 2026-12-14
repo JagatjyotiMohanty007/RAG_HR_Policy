@@ -1,4 +1,4 @@
-# FileRAG
+# RAG_HR_Policy
 
 A local, single-user Streamlit document assistant. Python 3.12 recommended.
 
@@ -30,3 +30,4 @@ Treat the database as sensitive plaintext. Anyone with access to this installati
 
 ## Tests
 Run `python -m unittest -v` using the virtual environment. Tests use temporary SQLite storage and mock provider responses. No API keys or model downloads are required for tests.
+<img width="932" height="476" alt="image" src="https://github.com/user-attachments/assets/ae4994d3-8910-4278-9cc6-4f9901472f07" />
